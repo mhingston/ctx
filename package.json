@@ -1,0 +1,33 @@
+{
+  "name": "ctx-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Decision Trace MCP Server",
+  "repository": "https://github.com/mhingston/ctx",
+  "author": "Mark Hingston",
+  "license": "MIT",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/server.ts",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "seed": "tsx scripts/seed-trace.ts",
+    "risk-check": "tsx scripts/risk-check.ts",
+    "similarity": "tsx scripts/similarity.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "sql.js": "^1.10.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
